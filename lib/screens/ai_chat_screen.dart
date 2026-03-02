@@ -7,6 +7,8 @@ import '../providers/campus_places_provider.dart';
 import '../services/firestore_service.dart';
 import '../models/event_today.dart';
 import '../widgets/chat_bubble.dart';
+import '../utils/ui_utils.dart';
+import '../providers/auth_provider.dart' as auth;
 
 /// ──────────────────────────────────────────────
 ///  AI CHAT SCREEN
@@ -79,6 +81,13 @@ class _AIChatScreenState extends State<AIChatScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Campus AI'),
+        leading: IconButton(
+          icon: const Icon(Icons.logout_rounded),
+          onPressed: () => UIUtils.showLogoutConfirmation(
+            context,
+            context.read<auth.AuthProvider>(),
+          ),
+        ),
         actions: [
           Icon(Icons.auto_awesome, color: Colors.white.withValues(alpha: 0.7)),
           const SizedBox(width: 16),

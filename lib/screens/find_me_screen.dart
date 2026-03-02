@@ -7,6 +7,8 @@ import '../providers/location_provider.dart';
 import '../providers/campus_places_provider.dart';
 import '../widgets/place_card.dart';
 import '../models/campus_place.dart';
+import '../utils/ui_utils.dart';
+import '../providers/auth_provider.dart' as auth;
 
 /// ──────────────────────────────────────────────
 ///  FIND ME SCREEN — Map + Nearby Places
@@ -99,6 +101,13 @@ class _FindMeScreenState extends State<FindMeScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Find Me'),
+        leading: IconButton(
+          icon: const Icon(Icons.logout_rounded),
+          onPressed: () => UIUtils.showLogoutConfirmation(
+            context,
+            context.read<auth.AuthProvider>(),
+          ),
+        ),
         actions: [
           IconButton(
             icon: const Icon(Icons.my_location),

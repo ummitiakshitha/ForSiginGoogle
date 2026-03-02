@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "766074759632",
+    "project_id": "noteapp-83886",
+    "storage_bucket": "noteapp-83886.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766074759632:android:7515933fc0fd54a1bd71d5",
+        "android_client_info": {
+          "package_name": "com.sisir.maps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "766074759632-c42qlal1koq1k8c20p6s26oemhqggg0s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzjmz3y2tFBnlWYT0fGeHkpqyt121FYck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "766074759632-9sgd1pk8puambifr72i1n51qfsh3djpl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,156 @@
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+Variant: release
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+Variant: profile
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+
+> Task :cloud_firestore:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+
+> Task :firebase_auth:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+
+> Task :firebase_core:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+
+> Task :flutter_plugin_android_lifecycle:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+
+> Task :geocoding_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+
+> Task :geolocator_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+
+> Task :google_maps_flutter_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+
+> Task :google_sign_in_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+
+> Task :path_provider_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 80:EF:2E:9A:62:24:78:6D:CE:43:7B:DC:13:90:A4:D4
+SHA1: D5:FA:BD:B6:08:5F:D2:89:ED:D9:62:98:EC:81:C9:30:13:0D:9B:18
+SHA-256: 76:4D:9D:91:E9:B0:43:63:4A:B9:CC:48:94:62:05:CE:9B:BA:8F:1A:70:23:00:B7:B3:D1:28:79:3C:47:61:8F
+Valid until: Tuesday, 22 February, 2056
+----------
+
+[Incubating] Problems report is available at: file:///E:/sem%206/mad_mao/map_connect/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 13s
+14 actionable tasks: 10 executed, 4 up-to-date

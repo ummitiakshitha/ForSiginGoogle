@@ -39,7 +39,10 @@ class AuthProvider extends ChangeNotifier {
       _error = null;
       return true;
     } on FirebaseAuthException catch (e) {
-      _error = e.message;
+      _error = e.message ?? e.code;
+      return false;
+    } catch (e) {
+      _error = e.toString();
       return false;
     } finally {
       _setLoading(false);
@@ -54,7 +57,10 @@ class AuthProvider extends ChangeNotifier {
       _error = null;
       return true;
     } on FirebaseAuthException catch (e) {
-      _error = e.message;
+      _error = e.message ?? e.code;
+      return false;
+    } catch (e) {
+      _error = e.toString();
       return false;
     } finally {
       _setLoading(false);
@@ -69,7 +75,7 @@ class AuthProvider extends ChangeNotifier {
       _error = null;
       return true;
     } on FirebaseAuthException catch (e) {
-      _error = e.message;
+      _error = e.message ?? e.code;
       return false;
     } catch (e) {
       _error = e.toString();

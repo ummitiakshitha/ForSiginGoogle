@@ -39,17 +39,17 @@ class AuthService {
 
   // Sign in with Google
   Future<UserCredential> signInWithGoogle() async {
+    // Trigger the Google Sign-In flow
     final GoogleSignInAccount? googleUser = await _googleSignIn.signIn();
     if (googleUser == null) {
-      throw FirebaseAuthException(
-        code: 'sign-in-cancelled',
-        message: 'Google sign-in was cancelled',
-      );
+      throw Exception('Google sign-in was cancelled by user');
     }
 
+    // Obtain the auth details from the request
     final GoogleSignInAuthentication googleAuth =
         await googleUser.authentication;
 
+    // Create a new credential for Firebase
     final credential = GoogleAuthProvider.credential(
       accessToken: googleAuth.accessToken,
       idToken: googleAuth.idToken,
@@ -60,7 +60,12 @@ class AuthService {
 
   // Logout
   Future<void> logout() async {
-    await _googleSignIn.signOut();
+    try {
+      // Sign out from Google only if possible; ignore if not initialized/used
+      await _googleSignIn.signOut();
+    } catch (_) {
+      // Ignore Google sign-out errors (e.g., Client ID not set on web)
+    }
     await _auth.signOut();
   }
 }

@@ -7,6 +7,7 @@ import '../providers/help_request_provider.dart';
 import '../widgets/request_card.dart';
 import '../widgets/loading_overlay.dart';
 import 'request_detail_screen.dart';
+import '../utils/ui_utils.dart';
 
 /// ──────────────────────────────────────────────
 ///  REQUEST HELP SCREEN (TAB 3)
@@ -109,7 +110,16 @@ class _StudentRequestViewState extends State<_StudentRequestView> {
     final helper = context.watch<HelpRequestProvider>();
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Request Help')),
+      appBar: AppBar(
+        title: const Text('Request Help'),
+        leading: IconButton(
+          icon: const Icon(Icons.logout_rounded),
+          onPressed: () => UIUtils.showLogoutConfirmation(
+            context,
+            context.read<app.AuthProvider>(),
+          ),
+        ),
+      ),
       body: LoadingOverlay(
         isLoading: helper.isLoading,
         child: SingleChildScrollView(
@@ -268,7 +278,16 @@ class _VolunteerRequestView extends StatelessWidget {
     );
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Nearby Requests')),
+      appBar: AppBar(
+        title: const Text('Nearby Requests'),
+        leading: IconButton(
+          icon: const Icon(Icons.logout_rounded),
+          onPressed: () => UIUtils.showLogoutConfirmation(
+            context,
+            context.read<app.AuthProvider>(),
+          ),
+        ),
+      ),
       body: nearby.isEmpty
           ? Center(
               child: Column(
