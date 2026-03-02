@@ -74,11 +74,10 @@ class AuthProvider extends ChangeNotifier {
       await _authService.signInWithGoogle();
       _error = null;
       return true;
-    } on FirebaseAuthException catch (e) {
-      _error = e.message ?? e.code;
-      return false;
     } catch (e) {
       _error = e.toString();
+      if (e is FirebaseAuthException) _error = e.message ?? e.code;
+      debugPrint('AuthProvider: Google Sign-In failed: $e');
       return false;
     } finally {
       _setLoading(false);

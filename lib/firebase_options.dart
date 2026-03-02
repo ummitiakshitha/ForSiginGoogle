@@ -29,8 +29,8 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyC8Xo331X78q4WzJXRKlq2JmwykFBQp1Ws',
-    appId: '1:766074759632:android:f842a9b9f4bed778bd71d5',
+    apiKey: 'AIzaSyCzjmz3y2tFBnlWYT0fGeHkpqyt121FYck',
+    appId: '1:766074759632:android:7515933fc0fd54a1bd71d5',
     messagingSenderId: '766074759632',
     projectId: 'noteapp-83886',
     storageBucket: 'noteapp-83886.firebasestorage.app',

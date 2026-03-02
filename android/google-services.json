@@ -14,6 +14,22 @@
       },
       "oauth_client": [
         {
+          "client_id": "766074759632-bpe0lkjjimgjsv1agaufps20orr98q03.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sisir.maps",
+            "certificate_hash": "e52417d579c23e9cf397d5df96768d4a4156e032"
+          }
+        },
+        {
+          "client_id": "766074759632-vef3ci3ohh8q6cfsffboudd11lck7v55.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sisir.maps",
+            "certificate_hash": "d5fabdb6085fd289edd96298ec81c930130d9b18"
+          }
+        },
+        {
           "client_id": "766074759632-c42qlal1koq1k8c20p6s26oemhqggg0s.apps.googleusercontent.com",
           "client_type": 3
         }
